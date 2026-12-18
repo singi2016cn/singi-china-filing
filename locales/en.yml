@@ -1,0 +1,6 @@
+en:
+  theme_metadata:
+    description: A Discourse theme component for displaying China website filing information
+      in the footer.
+    settings:
+      example_setting: A description of a setting.

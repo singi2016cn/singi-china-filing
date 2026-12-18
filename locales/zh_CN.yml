@@ -1,0 +1,16 @@
+zh_CN:
+  theme_metadata:
+    description: 用于在页脚展示中国网站备案信息的 Discourse 主题组件。
+    settings:
+      show_icp_filing: 显示 ICP 备案信息。
+      icp_number: 要显示的 ICP 备案号。
+      icp_url: ICP 备案查询网址。
+      show_police_filing: 显示公安联网备案信息。
+      police_number: 要显示的公安联网备案号。
+      police_url: 公安联网备案查询网址。
+      show_police_badge: 在公安联网备案号前显示公安备案图标。
+      show_copyright: 显示版权文本。
+      copyright_text: 页脚显示的版权文本。
+  filing_information: 中国网站备案信息
+  icp_filing: ICP 备案
+  police_filing: 公安联网备案

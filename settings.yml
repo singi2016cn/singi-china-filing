@@ -1,2 +1,35 @@
-example_setting:
+show_icp_filing:
   default: true
+  type: bool
+
+icp_number:
+  default: ""
+  type: string
+
+icp_url:
+  default: "https://beian.miit.gov.cn"
+  type: string
+
+show_police_filing:
+  default: true
+  type: bool
+
+police_number:
+  default: ""
+  type: string
+
+police_url:
+  default: "http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31011002002436"
+  type: string
+
+show_police_badge:
+  default: true
+  type: bool
+
+show_copyright:
+  default: false
+  type: bool
+
+copyright_text:
+  default: ""
+  type: string

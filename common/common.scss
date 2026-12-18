@@ -21,8 +21,18 @@
   }
 
   &__link {
-    color: inherit;
+    color: var(--primary-medium);
     text-decoration: none;
+
+    &:link,
+    &:visited {
+      color: var(--primary-medium);
+    }
+
+    html.discourse-no-touch &:hover {
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+    }
 
     &:focus-visible {
       outline: 2px solid var(--tertiary);

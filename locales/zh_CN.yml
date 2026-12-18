@@ -10,7 +10,8 @@ zh_CN:
       police_url: 公安联网备案查询网址。
       show_police_badge: 在公安联网备案号前显示公安备案图标。
       show_copyright: 显示版权文本。
-      copyright_text: 页脚显示的版权文本。
+      copyright_text: >-
+        页脚显示的版权文本。示例：Copyright © 2026 Zhulishe. All Rights
+        Reserved. 竹立社 版权所有。
   filing_information: 中国网站备案信息
   icp_filing: ICP 备案
-  police_filing: 公安联网备案

@@ -28,6 +28,29 @@ RSpec.describe "China filing footer" do
       ".china-filing-footer__link[href='http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31011002002436']",
       text: "京公网安备 11000002000088号",
     )
+    police_link =
+      page.find(
+        ".china-filing-footer__link[href='http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31011002002436']",
+      )
+    expect(police_link.text.strip).to eq("京公网安备 11000002000088号")
+    expect(page.evaluate_script(<<~JS)).to eq(true)
+        (() => {
+          const footer = document.querySelector(".china-filing-footer");
+          const link = document.querySelector(
+            ".china-filing-footer__link[href='http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31011002002436']",
+          );
+          return getComputedStyle(link).color === getComputedStyle(footer).color;
+        })()
+      JS
+    police_link.hover
+    expect(page.evaluate_script(<<~JS)).to eq("underline")
+        (() => {
+          const link = document.querySelector(
+            ".china-filing-footer__link[href='http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31011002002436']",
+          );
+          return getComputedStyle(link).textDecorationLine;
+        })()
+      JS
     expect(page).to have_css(".china-filing-footer__item", text: "版权所有")
     expect(page).to have_css(".china-filing-footer__badge[src]")
     expect(page.evaluate_script(<<~JS)).to eq(true)

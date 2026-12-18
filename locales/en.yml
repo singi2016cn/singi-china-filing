@@ -11,7 +11,8 @@ en:
       police_url: The public security filing inquiry URL.
       show_police_badge: Show the public security filing badge before the filing number.
       show_copyright: Show copyright text.
-      copyright_text: Copyright text displayed in the footer.
+      copyright_text: >-
+        Copyright text displayed in the footer. Example: Copyright © 2026 Zhulishe.
+        All Rights Reserved. Zhulishe, Ltd. All rights reserved.
   filing_information: China website filing information
   icp_filing: ICP filing
-  police_filing: Public security filing

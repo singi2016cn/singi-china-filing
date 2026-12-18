@@ -90,7 +90,6 @@ export default class ChinaFilingFooter extends Component {
                     src={{this.policeBadgeUrl}}
                   />
                 {{/if}}
-                {{i18n (themePrefix "police_filing")}}
                 {{settings.police_number}}
               </a>
             {{else}}
@@ -102,7 +101,6 @@ export default class ChinaFilingFooter extends Component {
                     src={{this.policeBadgeUrl}}
                   />
                 {{/if}}
-                {{i18n (themePrefix "police_filing")}}
                 {{settings.police_number}}
               </span>
             {{/if}}
